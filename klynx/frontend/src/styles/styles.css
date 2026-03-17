@@ -1,0 +1,205 @@
+body {
+    background: #050c1b;
+    color: white;
+    font-family: 'Barlow', sans-serif;
+    margin: 0;
+}
+
+:root {
+    --primary: #00338D;
+    --accent: #00C8FF;
+    --accent2: #0080FF;
+    --bg: #061221;
+    --card: #0B1F3A;
+    --text: #E8F4FF;
+    --muted: #7AA8CC;
+}
+
+body {
+    margin: 0;
+    font-family: 'Barlow', sans-serif;
+    background: radial-gradient(circle at top, #0c2a5a, #02060d 70%);
+    color: #e8f4ff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Barlow', sans-serif;
+    background: linear-gradient(160deg, #061221, #081f3a);
+    color: var(--text);
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #00338D;
+}
+
+.logo {
+    height: 130px;
+    width: auto;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 22px;
+}
+
+.brand-sub {
+    font-size: 12px;
+    color: #7aa8cc;
+    letter-spacing: 2px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #0080FF, #00C8FF);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-family: 'Rajdhani';
+    font-size: 72px;
+    margin: 0;
+}
+
+.hero span {
+    color: #00C8FF;
+}
+
+.hero p {
+    color: #8FB6D8;
+    line-height: 1.6;
+    margin: 25px 0 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #0080FF, #00C8FF);
+    padding: 14px 28px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid #6fa9ff;
+    padding: 14px 28px;
+    background: transparent;
+    color: #6fa9ff;
+}
+
+/* STATS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 80px;
+    background: #081b30;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h2 {
+    color: #00C8FF;
+    font-size: 42px;
+}
+
+.stat-box p {
+    color: #9CC0E0;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+/* NETWORK ANIMATION */
+
+#networkCanvas {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 55%;
+    height: 100%;
+    z-index: 1;
+}
+
+.capabilities {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 120px 80px;
+    background: transparent;
+}
+
+.cap-card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    color: #00205B;
+}
+
+.cap-card h3 {
+    font-family: 'Rajdhani';
+    margin-bottom: 15px;
+}
+
+.cap-card p {
+    color: #4a5f7a;
+    line-height: 1.6;
+}

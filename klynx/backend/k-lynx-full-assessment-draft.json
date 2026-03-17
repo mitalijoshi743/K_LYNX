@@ -1,0 +1,122 @@
+{
+  "companyOverview": {
+    "primaryIndustry": "Asset & Wealth Management",
+    "secondaryIndustry": "Healthcare & Life Sciences",
+    "selectedRegions": [
+      "North America",
+      "South Asia",
+      "East Asia",
+      "Latin America",
+      "Eastern Europe"
+    ],
+    "regionalExposure": {
+      "North America": {
+        "channels": [
+          "Revenue Market"
+        ],
+        "importance": "Core (Enterprise continuity dependent)",
+        "revenue": {
+          "contribution": "More than 50%",
+          "concentration": "Moderately diversified"
+        },
+        "operations": {},
+        "logistics": {},
+        "sourcing": {}
+      },
+      "South Asia": {
+        "channels": [
+          "Operational / Production Activity"
+        ],
+        "importance": "Significant (Important but replaceable with disruption)",
+        "operations": {
+          "dependency": "Minimal impact",
+          "replaceTime": "3–12 months",
+          "energyIntensity": "Low"
+        }
+      },
+      "East Asia": {
+        "channels": [
+          "Strategic Sourcing / Procurement"
+        ],
+        "importance": "Significant (Important but replaceable with disruption)",
+        "revenue": {},
+        "sourcing": {
+          "concentration": "Moderate concentration",
+          "availability": "Partially substitutable"
+        }
+      },
+      "Latin America": {
+        "channels": [
+          "Strategic Sourcing / Procurement"
+        ],
+        "sourcing": {
+          "concentration": "Moderate concentration",
+          "availability": "No viable alternatives"
+        }
+      },
+      "Eastern Europe": {
+        "channels": [
+          "Technology / Data Infrastructure"
+        ],
+        "importance": "Significant (Important but replaceable with disruption)",
+        "technology": {
+          "criticality": "Core business systems",
+          "redundancy": "Minimal redundancy"
+        }
+      }
+    },
+    "enterpriseMultipliers": {
+      "crossBorderDependency": "Low",
+      "financialLeverage": "Low leverage",
+      "revenueDiversification": "Concentrated in limited markets"
+    }
+  },
+  "workforceExposure": {
+    "globalWorkforceSize": "500 – 5,000",
+    "geographicConcentration": "Moderately distributed",
+    "criticalTalentDependency": "Moderate",
+    "laborStructureExposure": "Significant union presence",
+    "operationalWorkforceFlexibility": "On-site critical / low flexibility",
+    "workforceCostRigidity": "Moderately flexible",
+    "publicVisibilitySensitivity": "Low public visibility"
+  },
+  "financialExposure": {
+    "capitalStructure": "High leverage position",
+    "liquidityResilience": "Adequate buffer",
+    "revenuePredictability": "Highly volatile",
+    "costStructureFlexibility": "Moderately flexible",
+    "fxExposure": "Significant exposure",
+    "pricingPower": "Moderate pricing power",
+    "capitalMarketAccess": "Moderate access"
+  },
+  "supplyChainExposure": {
+    "inputConcentration": "Concentrated in few suppliers/regions",
+    "sourcingSpread": "Multi-country within region",
+    "logisticsDependency": "Critical dependence",
+    "supplierSubstitutability": "Within 6–12 months",
+    "energyDependency": "Moderate sensitivity",
+    "criticalServices": [
+      "Cloud / Data hosting",
+      "Logistics management"
+    ],
+    "serviceDependencyLevel": "Limited",
+    "inventoryBuffer": "Just-in-time dependency"
+  },
+  "technologyExposure": {
+    "digitalDependency": "Moderate – Digital enables major processes",
+    "cloudConcentration": "Single provider with no redundancy",
+    "cyberExposure": "Moderate exposure",
+    "dataRegulationComplexity": "Multiple regimes with moderate complexity",
+    "digitalRedundancy": "Minimal recovery capability",
+    "aiDependency": "Moderate integration"
+  },
+  "regulatoryExposure": {
+    "regulatoryIntensity": "Moderate oversight",
+    "jurisdictionComplexity": "Multi-country regulators",
+    "licensingDependency": "Critical – business continuity license dependent",
+    "enforcementSensitivity": "Moderate financial impact",
+    "policyExposure": "Limited exposure",
+    "govRevenueDependence": "None"
+  },
+  "customExposures": []
+}
